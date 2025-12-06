@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Martel+Sans:wght@900&family=Poppins:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Hardik's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="firstSection">
+            <div class="leftSection">Hi, my name is <span class="purple">Hardik</span>
+                <div>And I am a passionate</div>
+                <span id="element"></span>
+            </div>
+
+            <div class="rightSection">
+                <img src="dev.png" alt="">
+            </div>
+        </section>
+        <hr>
+        <section class="secondSection">
+            <h1>Past Experiences</h1>
+            <div class="horizontalLine">
+                <div class="vertical">
+                    <img src="logo.png" alt="">
+                    <div class="verticle-title">
+                        HTML 2025-2025
+                    </div>
+                    <div class="verticle-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem delectus earum ipsa.</div>
+                </div>
+                <div class="vertical">
+                    <img src="logo.png" alt="">
+                    <div class="verticle-title">
+                        HTML 2025-2025
+                    </div>
+                    <div class="verticle-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem delectus earum ipsa.</div>
+                </div>
+                <div class="vertical">
+                    <img src="logo.png" alt="">
+                    <div class="verticle-title">
+                        HTML 2025-2025
+                    </div>
+                    <div class="verticle-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem delectus earum ipsa.</div>
+                </div>
+                <div class="vertical">
+                    <img src="logo.png" alt="">
+                    <div class="verticle-title">
+                        HTML 2025-2025
+                    </div>
+                    <div class="verticle-desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem delectus earum ipsa.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['Canva Designer.', 'Web Designer.', 'Web Developer.'],
+            typeSpeed: 80,
+        });
+    </script>
+
+</body>
+
+</html>
